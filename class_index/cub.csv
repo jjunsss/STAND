@@ -1,0 +1,201 @@
+index,class,session
+0,Black footed Albatross,0
+1,Laysan Albatross,0
+2,Sooty Albatross,0
+3,Groove billed Ani,0
+4,Crested Auklet,0
+5,Least Auklet,0
+6,Parakeet Auklet,0
+7,Rhinoceros Auklet,0
+8,Brewer Blackbird,0
+9,Red winged Blackbird,0
+10,Rusty Blackbird,0
+11,Yellow headed Blackbird,0
+12,Bobolink,0
+13,Indigo Bunting,0
+14,Lazuli Bunting,0
+15,Painted Bunting,0
+16,Cardinal,0
+17,Spotted Catbird,0
+18,Gray Catbird,0
+19,Yellow breasted Chat,0
+20,Eastern Towhee,0
+21,Chuck will Widow,0
+22,Brandt Cormorant,0
+23,Red faced Cormorant,0
+24,Pelagic Cormorant,0
+25,Bronzed Cowbird,0
+26,Shiny Cowbird,0
+27,Brown Creeper,0
+28,American Crow,0
+29,Fish Crow,0
+30,Black billed Cuckoo,0
+31,Mangrove Cuckoo,0
+32,Yellow billed Cuckoo,0
+33,Gray crowned Rosy Finch,0
+34,Purple Finch,0
+35,Northern Flicker,0
+36,Acadian Flycatcher,0
+37,Great Crested Flycatcher,0
+38,Least Flycatcher,0
+39,Olive sided Flycatcher,0
+40,Scissor tailed Flycatcher,0
+41,Vermilion Flycatcher,0
+42,Yellow bellied Flycatcher,0
+43,Frigatebird,0
+44,Northern Fulmar,0
+45,Gadwall,0
+46,American Goldfinch,0
+47,European Goldfinch,0
+48,Boat tailed Grackle,0
+49,Eared Grebe,0
+50,Horned Grebe,0
+51,Pied billed Grebe,0
+52,Western Grebe,0
+53,Blue Grosbeak,0
+54,Evening Grosbeak,0
+55,Pine Grosbeak,0
+56,Rose breasted Grosbeak,0
+57,Pigeon Guillemot,0
+58,California Gull,0
+59,Glaucous winged Gull,0
+60,Heermann Gull,0
+61,Herring Gull,0
+62,Ivory Gull,0
+63,Ring billed Gull,0
+64,Slaty backed Gull,0
+65,Western Gull,0
+66,Anna Hummingbird,0
+67,Ruby throated Hummingbird,0
+68,Rufous Hummingbird,0
+69,Green Violetear,0
+70,Long tailed Jaeger,0
+71,Pomarine Jaeger,0
+72,Blue Jay,0
+73,Florida Jay,0
+74,Green Jay,0
+75,Dark eyed Junco,0
+76,Tropical Kingbird,0
+77,Gray Kingbird,0
+78,Belted Kingfisher,0
+79,Green Kingfisher,0
+80,Pied Kingfisher,0
+81,Ringed Kingfisher,0
+82,White breasted Kingfisher,0
+83,Red legged Kittiwake,0
+84,Horned Lark,0
+85,Pacific Loon,0
+86,Mallard,0
+87,Western Meadowlark,0
+88,Hooded Merganser,0
+89,Red breasted Merganser,0
+90,Mockingbird,0
+91,Nighthawk,0
+92,Clark Nutcracker,0
+93,White breasted Nuthatch,0
+94,Baltimore Oriole,0
+95,Hooded Oriole,0
+96,Orchard Oriole,0
+97,Scott Oriole,0
+98,Ovenbird,0
+99,Brown Pelican,0
+100,White Pelican,1
+101,Western Wood Pewee,1
+102,Sayornis,1
+103,American Pipit,1
+104,Whip poor Will,1
+105,Horned Puffin,1
+106,Common Raven,1
+107,White necked Raven,1
+108,American Redstart,1
+109,Geococcyx,1
+110,Loggerhead Shrike,2
+111,Great Grey Shrike,2
+112,Baird Sparrow,2
+113,Black throated Sparrow,2
+114,Brewer Sparrow,2
+115,Chipping Sparrow,2
+116,Clay colored Sparrow,2
+117,House Sparrow,2
+118,Field Sparrow,2
+119,Fox Sparrow,2
+120,Grasshopper Sparrow,3
+121,Harris Sparrow,3
+122,Henslow Sparrow,3
+123,Le Conte Sparrow,3
+124,Lincoln Sparrow,3
+125,Nelson Sharp tailed Sparrow,3
+126,Savannah Sparrow,3
+127,Seaside Sparrow,3
+128,Song Sparrow,3
+129,Tree Sparrow,3
+130,Vesper Sparrow,4
+131,White crowned Sparrow,4
+132,White throated Sparrow,4
+133,Cape Glossy Starling,4
+134,Bank Swallow,4
+135,Barn Swallow,4
+136,Cliff Swallow,4
+137,Tree Swallow,4
+138,Scarlet Tanager,4
+139,Summer Tanager,4
+140,Artic Tern,5
+141,Black Tern,5
+142,Caspian Tern,5
+143,Common Tern,5
+144,Elegant Tern,5
+145,Forsters Tern,5
+146,Least Tern,5
+147,Green tailed Towhee,5
+148,Brown Thrasher,5
+149,Sage Thrasher,5
+150,Black capped Vireo,6
+151,Blue headed Vireo,6
+152,Philadelphia Vireo,6
+153,Red eyed Vireo,6
+154,Warbling Vireo,6
+155,White eyed Vireo,6
+156,Yellow throated Vireo,6
+157,Bay breasted Warbler,6
+158,Black and white Warbler,6
+159,Black throated Blue Warbler,6
+160,Blue winged Warbler,7
+161,Canada Warbler,7
+162,Cape May Warbler,7
+163,Cerulean Warbler,7
+164,Chestnut sided Warbler,7
+165,Golden winged Warbler,7
+166,Hooded Warbler,7
+167,Kentucky Warbler,7
+168,Magnolia Warbler,7
+169,Mourning Warbler,7
+170,Myrtle Warbler,8
+171,Nashville Warbler,8
+172,Orange crowned Warbler,8
+173,Palm Warbler,8
+174,Pine Warbler,8
+175,Prairie Warbler,8
+176,Prothonotary Warbler,8
+177,Swainson Warbler,8
+178,Tennessee Warbler,8
+179,Wilson Warbler,8
+180,Worm eating Warbler,9
+181,Yellow Warbler,9
+182,Northern Waterthrush,9
+183,Louisiana Waterthrush,9
+184,Bohemian Waxwing,9
+185,Cedar Waxwing,9
+186,American Three toed Woodpecker,9
+187,Pileated Woodpecker,9
+188,Red bellied Woodpecker,9
+189,Red cockaded Woodpecker,9
+190,Red headed Woodpecker,10
+191,Downy Woodpecker,10
+192,Bewick Wren,10
+193,Cactus Wren,10
+194,Carolina Wren,10
+195,House Wren,10
+196,Marsh Wren,10
+197,Rock Wren,10
+198,Winter Wren,10
+199,Common Yellowthroat,10

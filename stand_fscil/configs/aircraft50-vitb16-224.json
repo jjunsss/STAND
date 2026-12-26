@@ -1,0 +1,67 @@
+{
+  "name": "aircraft50-vitb16-224",
+  "title": "ViT-B/16 on FGVC-Aircraft (50 base classes), 224 px",
+  "benchmark": "aircraft50",
+  "backbone": {
+    "name": "ViT-B/16",
+    "architecture": "vit_b_16",
+    "initialization": "timm vit_base_patch16_224.augreg_in21k_ft_in1k",
+    "feature_dim": 768,
+    "feature": "0.5 * pooled + 0.5 * MLP(pooled)"
+  },
+  "head": {
+    "type": "prototype",
+    "classes": 50
+  },
+  "input": {
+    "size": 224,
+    "renormalize_to_half": true,
+    "evaluation": {
+      "resize": 256,
+      "center_crop": 224,
+      "interpolation": "bilinear",
+      "antialias": true,
+      "mean": [0.485, 0.456, 0.406],
+      "std": [0.229, 0.224, 0.225]
+    },
+    "training": "random resized crop to 224 x 224 (area 0.2 to 1, aspect ratio 3/4 to 4/3, bilinear) of the original photo"
+  },
+  "training": {
+    "optimizer": "AdamW (betas 0.9 and 0.999; no weight decay on biases, normalization layers, class token and position embedding)",
+    "momentum": null,
+    "nesterov": null,
+    "weight_decay": 0.05,
+    "learning_rate": 0.0001,
+    "learning_rate_new_layers": 0.001,
+    "schedule": "cosine over 30 epochs. Backbone: half the rate in epoch 2, the full rate in epoch 3. New layers (the MLP): 0.2 of the rate in epoch 1, the full rate in epochs 2-3. Both: cosine from epoch 4, down to 1% after epoch 30. Backbone rate by depth: x 1 in the last block and the final normalization, then x 0.75 per block towards the input: x 0.75^11 in the first block, x 0.75^12 in the embeddings.",
+    "epochs": 30,
+    "batch_size": 64,
+    "images": 1667,
+    "steps_per_epoch": 27,
+    "total_steps": 810,
+    "augmentation": "random resized crop, horizontal flip (probability 0.5)",
+    "unfreezing": "epoch 1: backbone frozen; epochs 2-3: only the last two blocks and the final normalization of the backbone train; from epoch 4: the whole backbone trains"
+  },
+  "seeds": [1, 2, 3],
+  "default_seed": 1,
+  "weights": {
+    "1": {
+      "file": "aircraft50-vitb16-224-seed1.safetensors",
+      "sha256": "fbddf347620a207f48c7b02dc427c62383d3a7f753efbdd19419208824c3f38d"
+    },
+    "2": {
+      "file": "aircraft50-vitb16-224-seed2.safetensors",
+      "sha256": "6e3fe4a3db7d2ed1f29992d2401df2382af00f843f4e60ebbbd686581b5e848d"
+    },
+    "3": {
+      "file": "aircraft50-vitb16-224-seed3.safetensors",
+      "sha256": "ee1bdb966654fac11cf2676dac4ac995f13a9beda3736c94f910f2f7ae53d360"
+    }
+  },
+  "session_0_accuracy": {
+    "1": 69.26,
+    "2": 69.11,
+    "3": 69.29
+  },
+  "notes": []
+}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these models, lists or scores, please cite the paper below."
+type: software
+title: "STAND base models for few-shot class-incremental learning"
+authors:
+  - given-names: Junsu
+    family-names: Kim
+  - given-names: Seungryul
+    family-names: Baek
+preferred-citation:
+  type: article
+  title: "Teaching Students to Stand on Their Own: Distilling Vision Foundation Models for Fine-Grained Few-Shot Class-Incremental Learning"
+  authors:
+    - given-names: Junsu
+      family-names: Kim
+    - given-names: Seungryul
+      family-names: Baek
+  year: 2026
+  month: 11
+  journal: "arXiv preprint arXiv:2611.33749"
+  doi: 10.48550/arXiv.2611.33749
+  url: "https://arxiv.org/abs/2611.33749"

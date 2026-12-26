@@ -1,0 +1,69 @@
+{
+  "name": "emds7-resnet12-224",
+  "title": "ResNet-12 on EMDS-7, 224 px",
+  "benchmark": "emds7",
+  "backbone": {
+    "name": "ResNet12",
+    "architecture": "resnet12",
+    "initialization": "random",
+    "feature_dim": 640,
+    "feature": "0.5 * pooled + 0.5 * MLP(pooled)"
+  },
+  "head": {
+    "type": "prototype",
+    "classes": 19
+  },
+  "input": {
+    "size": 224,
+    "renormalize_to_half": false,
+    "evaluation": {
+      "resize": [224, 224],
+      "center_crop": null,
+      "interpolation": "bilinear",
+      "antialias": true,
+      "mean": [0.485, 0.456, 0.406],
+      "std": [0.229, 0.224, 0.225]
+    },
+    "training": "random resized crop to 224 x 224 (area 0.2 to 1, aspect ratio 3/4 to 4/3, bilinear) of the original photo"
+  },
+  "training": {
+    "optimizer": "SGD",
+    "momentum": 0.9,
+    "nesterov": true,
+    "weight_decay": 0.0005,
+    "learning_rate": 0.3,
+    "learning_rate_new_layers": null,
+    "schedule": "cosine to 0 over 400 epochs, stepped once per epoch, no warm-up; one rate for all layers",
+    "epochs": 400,
+    "batch_size": 64,
+    "images": 380,
+    "steps_per_epoch": 6,
+    "total_steps": 2400,
+    "augmentation": "random resized crop, horizontal flip (probability 0.5)",
+    "unfreezing": "none, all layers train from the first epoch"
+  },
+  "seeds": [1, 2, 3],
+  "default_seed": 1,
+  "weights": {
+    "1": {
+      "file": "emds7-resnet12-224-seed1.safetensors",
+      "sha256": "43270f7042f3d18861dec9cc418ddc2c1a737da7a2bf7980010e05a67a572e9e"
+    },
+    "2": {
+      "file": "emds7-resnet12-224-seed2.safetensors",
+      "sha256": "00a90ff183428f607a4238717b0e1863830ae1c0e8fff52c922f612ad173e3f8"
+    },
+    "3": {
+      "file": "emds7-resnet12-224-seed3.safetensors",
+      "sha256": "8766c6885900b028825da7110bb9fa3535de6033b38541a416d70a97cabc89d0"
+    }
+  },
+  "session_0_accuracy": {
+    "1": 85.79,
+    "2": 85.83,
+    "3": 85.98
+  },
+  "notes": [
+    "The paper reports this model in Table 7."
+  ]
+}

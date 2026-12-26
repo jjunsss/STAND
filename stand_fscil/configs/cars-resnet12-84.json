@@ -1,0 +1,69 @@
+{
+  "name": "cars-resnet12-84",
+  "title": "ResNet-12 on Stanford Cars, 84 px",
+  "benchmark": "cars",
+  "backbone": {
+    "name": "ResNet12",
+    "architecture": "resnet12",
+    "initialization": "random",
+    "feature_dim": 640,
+    "feature": "0.5 * pooled + 0.5 * MLP(pooled)"
+  },
+  "head": {
+    "type": "prototype",
+    "classes": 106
+  },
+  "input": {
+    "size": 84,
+    "renormalize_to_half": false,
+    "evaluation": {
+      "resize": [84, 84],
+      "center_crop": null,
+      "interpolation": "bilinear",
+      "antialias": true,
+      "mean": [0.485, 0.456, 0.406],
+      "std": [0.229, 0.224, 0.225]
+    },
+    "training": "random resized crop to 84 x 84 (area 0.2 to 1, aspect ratio 3/4 to 4/3, bilinear) of the original photo"
+  },
+  "training": {
+    "optimizer": "SGD",
+    "momentum": 0.9,
+    "nesterov": true,
+    "weight_decay": 0.0005,
+    "learning_rate": 0.3,
+    "learning_rate_new_layers": null,
+    "schedule": "cosine to 0 over 400 epochs, stepped once per epoch, no warm-up; one rate for all layers",
+    "epochs": 400,
+    "batch_size": 64,
+    "images": 4240,
+    "steps_per_epoch": 67,
+    "total_steps": 26800,
+    "augmentation": "random resized crop, horizontal flip (probability 0.5), AutoAugment (ImageNet policy, MEL implementation)",
+    "unfreezing": "none, all layers train from the first epoch"
+  },
+  "seeds": [1, 2, 3],
+  "default_seed": 1,
+  "weights": {
+    "1": {
+      "file": "cars-resnet12-84-seed1.safetensors",
+      "sha256": "729f6d6f526e6a5629a7d7220eeaadc68b31cd5ec1eedf8677ac283ba23e4e9e"
+    },
+    "2": {
+      "file": "cars-resnet12-84-seed2.safetensors",
+      "sha256": "2a19fe0f9da10cb7249543efe55ed55522b9910db697e527e99afd337d06b896"
+    },
+    "3": {
+      "file": "cars-resnet12-84-seed3.safetensors",
+      "sha256": "7056e9df4e5c325dc5a89abc2b57d958d6f6d2d03aa038ff07b6ab02c5421f0e"
+    }
+  },
+  "session_0_accuracy": {
+    "1": 95.54,
+    "2": 95.85,
+    "3": 95.67
+  },
+  "notes": [
+    "The paper reports this model in Table 1 and Table S5."
+  ]
+}

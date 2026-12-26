@@ -1,0 +1,60 @@
+{
+  "name": "cub-vitb16-224",
+  "title": "ViT-B/16 on CUB-200-2011, 224 px",
+  "benchmark": "cub",
+  "backbone": {
+    "name": "ViT-B/16",
+    "architecture": "vit_b_16",
+    "initialization": "timm vit_base_patch16_224.augreg_in21k_ft_in1k",
+    "feature_dim": 768,
+    "feature": "0.5 * pooled + 0.5 * MLP(pooled)"
+  },
+  "head": {
+    "type": "prototype",
+    "classes": 100
+  },
+  "input": {
+    "size": 224,
+    "renormalize_to_half": true,
+    "evaluation": {
+      "resize": 256,
+      "center_crop": 224,
+      "interpolation": "bilinear",
+      "antialias": true,
+      "mean": [0.485, 0.456, 0.406],
+      "std": [0.229, 0.224, 0.225]
+    },
+    "training": "random resized crop to 224 x 224 (area 0.2 to 1, aspect ratio 3/4 to 4/3, bilinear) of the original photo"
+  },
+  "training": {
+    "optimizer": "AdamW (betas 0.9 and 0.999; no weight decay on biases, normalization layers, class token and position embedding)",
+    "momentum": null,
+    "nesterov": null,
+    "weight_decay": 0.05,
+    "learning_rate": 0.0001,
+    "learning_rate_new_layers": 0.001,
+    "schedule": "cosine over 60 epochs, stopped after 40. Backbone: linear warm-up in epochs 6-10. New layers (the MLP): 0.2 of the rate in epoch 1, the full rate in epochs 2-10. Both: cosine from epoch 11, down to 1% after epoch 60. Backbone rate by depth: x 1 in the last block and the final normalization, then x 0.75 per block towards the input: x 0.75^11 in the first block, x 0.75^12 in the embeddings.",
+    "epochs": 40,
+    "batch_size": 64,
+    "images": 3000,
+    "steps_per_epoch": 47,
+    "total_steps": 1880,
+    "augmentation": "random resized crop, horizontal flip (probability 0.5)",
+    "unfreezing": "epochs 1-5: backbone frozen; epochs 6-10: only the last two blocks and the final normalization of the backbone train; from epoch 11: the whole backbone trains"
+  },
+  "seeds": [2],
+  "default_seed": 2,
+  "weights": {
+    "2": {
+      "file": "cub-vitb16-224-seed2.safetensors",
+      "sha256": "985c79cc03b78dd42cae1cc5371a0f4c332ea482851a7b05309e9d440da51037"
+    }
+  },
+  "session_0_accuracy": {
+    "2": 90.34
+  },
+  "notes": [
+    "The authors of CUB-200-2011 warn that its photos overlap with ImageNet, so the network may have seen some of the test photos during its ImageNet pretraining.",
+    "The paper reports this model in Figure 5."
+  ]
+}

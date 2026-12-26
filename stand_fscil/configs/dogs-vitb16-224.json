@@ -1,0 +1,59 @@
+{
+  "name": "dogs-vitb16-224",
+  "title": "ViT-B/16 on Stanford Dogs, 224 px",
+  "benchmark": "dogs",
+  "backbone": {
+    "name": "ViT-B/16",
+    "architecture": "vit_b_16",
+    "initialization": "timm vit_base_patch16_224.augreg_in21k_ft_in1k",
+    "feature_dim": 768,
+    "feature": "0.5 * pooled + 0.5 * MLP(pooled)"
+  },
+  "head": {
+    "type": "prototype",
+    "classes": 80
+  },
+  "input": {
+    "size": 224,
+    "renormalize_to_half": true,
+    "evaluation": {
+      "resize": 256,
+      "center_crop": 224,
+      "interpolation": "bilinear",
+      "antialias": true,
+      "mean": [0.485, 0.456, 0.406],
+      "std": [0.229, 0.224, 0.225]
+    },
+    "training": "random resized crop to 224 x 224 (area 0.2 to 1, aspect ratio 3/4 to 4/3, bilinear) of the original photo"
+  },
+  "training": {
+    "optimizer": "AdamW (betas 0.9 and 0.999; no weight decay on biases, normalization layers, class token and position embedding)",
+    "momentum": null,
+    "nesterov": null,
+    "weight_decay": 0.05,
+    "learning_rate": 0.0001,
+    "learning_rate_new_layers": 0.001,
+    "schedule": "cosine over 30 epochs. Backbone: half the rate in epoch 2, the full rate in epoch 3. New layers (the MLP): 0.2 of the rate in epoch 1, the full rate in epochs 2-3. Both: cosine from epoch 4, down to 1% after epoch 30. Backbone rate by depth: x 1 in the last block and the final normalization, then x 0.75 per block towards the input: x 0.75^11 in the first block, x 0.75^12 in the embeddings.",
+    "epochs": 30,
+    "batch_size": 64,
+    "images": 8000,
+    "steps_per_epoch": 125,
+    "total_steps": 3750,
+    "augmentation": "random resized crop, horizontal flip (probability 0.5)",
+    "unfreezing": "epoch 1: backbone frozen; epochs 2-3: only the last two blocks and the final normalization of the backbone train; from epoch 4: the whole backbone trains"
+  },
+  "seeds": [2],
+  "default_seed": 2,
+  "weights": {
+    "2": {
+      "file": "dogs-vitb16-224-seed2.safetensors",
+      "sha256": "5867dd597b936e87fa49cccf284e437f944e96f63111860d63f12826c040296f"
+    }
+  },
+  "session_0_accuracy": {
+    "2": 91.16
+  },
+  "notes": [
+    "The photos of Stanford Dogs come from ImageNet, and the labels used for the ImageNet pretraining include its classes, new classes included."
+  ]
+}

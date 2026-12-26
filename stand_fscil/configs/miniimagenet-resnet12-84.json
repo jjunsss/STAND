@@ -1,0 +1,59 @@
+{
+  "name": "miniimagenet-resnet12-84",
+  "title": "ResNet-12 on miniImageNet, 84 px",
+  "benchmark": "miniimagenet",
+  "backbone": {
+    "name": "ResNet12",
+    "architecture": "resnet12",
+    "initialization": "random",
+    "feature_dim": 640,
+    "feature": "0.5 * pooled + 0.5 * MLP(pooled)"
+  },
+  "head": {
+    "type": "prototype",
+    "classes": 60
+  },
+  "input": {
+    "size": 84,
+    "renormalize_to_half": false,
+    "evaluation": {
+      "resize": [84, 84],
+      "center_crop": null,
+      "interpolation": "bilinear",
+      "antialias": true,
+      "mean": [0.485, 0.456, 0.406],
+      "std": [0.229, 0.224, 0.225]
+    },
+    "training": "random resized crop to 84 x 84 (area 0.2 to 1, aspect ratio 3/4 to 4/3, bilinear) of the original photo"
+  },
+  "training": {
+    "optimizer": "SGD",
+    "momentum": 0.9,
+    "nesterov": true,
+    "weight_decay": 0.0005,
+    "learning_rate": 0.3,
+    "learning_rate_new_layers": null,
+    "schedule": "cosine to 0 over 400 epochs, stepped once per epoch, no warm-up; one rate for all layers",
+    "epochs": 400,
+    "batch_size": 64,
+    "images": 30000,
+    "steps_per_epoch": 469,
+    "total_steps": 187600,
+    "augmentation": "random resized crop, horizontal flip (probability 0.5), AutoAugment (ImageNet policy, MEL implementation)",
+    "unfreezing": "none, all layers train from the first epoch"
+  },
+  "seeds": [2],
+  "default_seed": 2,
+  "weights": {
+    "2": {
+      "file": "miniimagenet-resnet12-84-seed2.safetensors",
+      "sha256": "2bc531041e84978d3278558f7fa6a713149ac2d3b53a1cc342688b1917aa3291"
+    }
+  },
+  "session_0_accuracy": {
+    "2": 86.08
+  },
+  "notes": [
+    "The paper reports this model in Table 6."
+  ]
+}

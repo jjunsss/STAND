@@ -1,0 +1,60 @@
+{
+  "name": "cub-resnet18-224",
+  "title": "ResNet-18 on CUB-200-2011, 224 px",
+  "benchmark": "cub",
+  "backbone": {
+    "name": "ResNet18",
+    "architecture": "resnet18",
+    "initialization": "torchvision ResNet18_Weights.IMAGENET1K_V1",
+    "feature_dim": 512,
+    "feature": "0.5 * pooled + 0.5 * MLP(pooled)"
+  },
+  "head": {
+    "type": "prototype",
+    "classes": 100
+  },
+  "input": {
+    "size": 224,
+    "renormalize_to_half": false,
+    "evaluation": {
+      "resize": 256,
+      "center_crop": 224,
+      "interpolation": "bilinear",
+      "antialias": true,
+      "mean": [0.485, 0.456, 0.406],
+      "std": [0.229, 0.224, 0.225]
+    },
+    "training": "random resized crop to 224 x 224 (area 0.2 to 1, aspect ratio 3/4 to 4/3, bilinear) of the original photo"
+  },
+  "training": {
+    "optimizer": "SGD",
+    "momentum": 0.9,
+    "nesterov": true,
+    "weight_decay": 0.0005,
+    "learning_rate": 0.002,
+    "learning_rate_new_layers": 0.02,
+    "schedule": "cosine over 60 epochs, stopped after 40. Backbone: linear warm-up in epochs 6-10. New layers (the MLP): 0.2 of the rate in epoch 1, the full rate in epochs 2-10. Both: cosine from epoch 11, down to 1% after epoch 60. Backbone rate by depth: x 1 in layer4, x 0.5 in layer3, x 0.25 in layer2, x 0.1 before that.",
+    "epochs": 40,
+    "batch_size": 64,
+    "images": 3000,
+    "steps_per_epoch": 47,
+    "total_steps": 1880,
+    "augmentation": "random resized crop, horizontal flip (probability 0.5)",
+    "unfreezing": "epochs 1-5: backbone frozen; epochs 6-10: only layer4 of the backbone trains; from epoch 11: the whole backbone trains. The BatchNorm layers of the backbone stay in evaluation mode."
+  },
+  "seeds": [2],
+  "default_seed": 2,
+  "weights": {
+    "2": {
+      "file": "cub-resnet18-224-seed2.safetensors",
+      "sha256": "b3625f90457abbb754770cbcf3e787d775dfdbfc916891f2d1d1faaff6eab541"
+    }
+  },
+  "session_0_accuracy": {
+    "2": 82.49
+  },
+  "notes": [
+    "The authors of CUB-200-2011 warn that its photos overlap with ImageNet, so the network may have seen some of the test photos during its ImageNet pretraining.",
+    "The paper reports this model in Figure 7(a)."
+  ]
+}
