@@ -47,7 +47,7 @@
   "weights": {
     "2": {
       "file": "miniimagenet-vitb16-224-seed2.safetensors",
-      "sha256": "ff92258fbdd7cc056183694dad9ea16d1fa06650197d2520aa70cc9ffca03442"
+      "sha256": "17b92022eb07cbb616b06d92a1187feb869401f3367ff069a277d3ef2a7c028b"
     }
   },
   "session_0_accuracy": {

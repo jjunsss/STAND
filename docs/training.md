@@ -66,17 +66,8 @@ LR is the learning rate. The MLP is the small network added after the backbone.
 
 <table>
 <tr><th nowrap align="left" width="190">Backbone</th><th nowrap align="left" width="115">Optimizer</th><th nowrap align="right" width="135">Backbone LR</th><th nowrap align="right" width="105">MLP LR</th><th nowrap align="right" width="100">Epochs</th><th nowrap align="left" width="155">Schedule</th></tr>
-<tr><td nowrap><a href="../stand_fscil/configs/aircraft50-resnet18-224.json"><samp>ResNet18</samp></a></td><td nowrap align="left">SGD</td><td nowrap align="right">0.002</td><td nowrap align="right">0.02</td><td nowrap align="right">60</td><td nowrap align="left">cosine</td></tr>
-<tr><td nowrap><a href="../stand_fscil/configs/aircraft50-resnet50-224.json"><samp>ResNet50</samp></a></td><td nowrap align="left">SGD</td><td nowrap align="right">0.002</td><td nowrap align="right">0.02</td><td nowrap align="right">50 of 60</td><td nowrap align="left">cosine</td></tr>
-<tr><td nowrap><a href="../stand_fscil/configs/aircraft50-vitb16-224.json"><samp>ViT-B/16</samp></a></td><td nowrap align="left">AdamW</td><td nowrap align="right">0.0001</td><td nowrap align="right">0.001</td><td nowrap align="right">30</td><td nowrap align="left">cosine</td></tr>
-</table>
-
-## aircraft50_stand
-
-<table>
-<tr><th nowrap align="left" width="190">Backbone</th><th nowrap align="left" width="115">Optimizer</th><th nowrap align="right" width="135">Backbone LR</th><th nowrap align="right" width="105">MLP LR</th><th nowrap align="right" width="100">Epochs</th><th nowrap align="left" width="155">Schedule</th></tr>
-<tr><td nowrap><a href="../stand_fscil/configs/aircraft50_stand-resnet12-84.json"><samp>ResNet12</samp></a></td><td nowrap align="left">SGD</td><td nowrap align="right">0.3</td><td nowrap align="right">0.3</td><td nowrap align="right">400</td><td nowrap align="left">cosine</td></tr>
-<tr><td nowrap><a href="../stand_fscil/configs/aircraft50_stand-resnet12-224.json"><samp>ResNet12-224</samp></a></td><td nowrap align="left">SGD</td><td nowrap align="right">0.3</td><td nowrap align="right">0.3</td><td nowrap align="right">400</td><td nowrap align="left">cosine</td></tr>
+<tr><td nowrap><a href="../stand_fscil/configs/aircraft50-resnet12-84.json"><samp>ResNet12</samp></a></td><td nowrap align="left">SGD</td><td nowrap align="right">0.3</td><td nowrap align="right">0.3</td><td nowrap align="right">400</td><td nowrap align="left">cosine</td></tr>
+<tr><td nowrap><a href="../stand_fscil/configs/aircraft50-resnet12-224.json"><samp>ResNet12-224</samp></a></td><td nowrap align="left">SGD</td><td nowrap align="right">0.3</td><td nowrap align="right">0.3</td><td nowrap align="right">400</td><td nowrap align="left">cosine</td></tr>
 </table>
 <!-- settings:end -->
 

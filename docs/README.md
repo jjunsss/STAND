@@ -37,12 +37,14 @@ model = load_model("aircraft", "ResNet12", seed=1,
                    weights="aircraft-resnet12-84-seed1.safetensors")
 ```
 
-You can also use Torch Hub with torchvision and safetensors installed.
+### PyTorch Hub
+
+With PyTorch, torchvision and safetensors installed, you can load a model directly from GitHub.
 
 ```python
 import torch
 
-model = torch.hub.load("jjunsss/STAND", "load_model", "aircraft", "ResNet12",
+model = torch.hub.load("jjunsss/STAND:v1.1", "load_model", "aircraft", "ResNet12",
                        seed=1, trust_repo=True)
 ```
 
@@ -73,7 +75,7 @@ print(model.classes[labels[0]])
 
 ## Benchmark protocol
 
-Each benchmark provides fixed lists of image paths and labels. Use the same benchmark as the checkpoint. The three [Aircraft splits](../class_index/README.md) differ in their base classes or image lists.
+Each benchmark provides fixed lists of image paths and labels. Use the same benchmark as the checkpoint. The [Aircraft splits](../class_index/README.md) share the same class order and test images. Use `aircraft` for 60 base classes or `aircraft50` for 50.
 
 ```python
 from stand_fscil import load_index, load_model

@@ -47,7 +47,7 @@
   "weights": {
     "2": {
       "file": "cub-vitb16-224-seed2.safetensors",
-      "sha256": "985c79cc03b78dd42cae1cc5371a0f4c332ea482851a7b05309e9d440da51037"
+      "sha256": "0652a6def7ed21cb358e83017008334f45243a0f0217326aa7162c155e5f555a"
     }
   },
   "session_0_accuracy": {

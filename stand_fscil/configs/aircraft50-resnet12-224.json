@@ -1,7 +1,7 @@
 {
-  "name": "aircraft50_stand-resnet12-224",
-  "title": "ResNet-12 on FGVC-Aircraft (50 base classes, STAND order), 224 px",
-  "benchmark": "aircraft50_stand",
+  "name": "aircraft50-resnet12-224",
+  "title": "ResNet-12 on FGVC-Aircraft (50 base classes), 224 px",
+  "benchmark": "aircraft50",
   "backbone": {
     "name": "ResNet12-224",
     "architecture": "resnet12",
@@ -46,8 +46,8 @@
   "default_seed": 2,
   "weights": {
     "2": {
-      "file": "aircraft50_stand-resnet12-224-seed2.safetensors",
-      "sha256": "35589a9294c5e0dc3f592626a896a64651dfea5882aec673d1d75b5bcb85f1d5"
+      "file": "aircraft50-resnet12-224-seed2.safetensors",
+      "sha256": "551eb0e71ee30cec274d031ecfcfd29be8f4ea60ae82822cb7eea551058ddd67"
     }
   },
   "session_0_accuracy": {

@@ -47,15 +47,15 @@
   "weights": {
     "1": {
       "file": "dogs-resnet12-84-seed1.safetensors",
-      "sha256": "8aa5b1e4723bf16b10ab1c977900927794cf78354fb95efabfe2f5a478fb4d55"
+      "sha256": "7aa9bd3383ce1174f3eb5c8dced141bc9bd8084967ef983631c175f3edc34da3"
     },
     "2": {
       "file": "dogs-resnet12-84-seed2.safetensors",
-      "sha256": "c29e384a339cafdd23c359ed80f1fa3e5289b74ea53f50da05652bcd144b9450"
+      "sha256": "052ddf1124d14cdaa9973f989d58974add6364df06ec7ae36568a34b35db96df"
     },
     "3": {
       "file": "dogs-resnet12-84-seed3.safetensors",
-      "sha256": "5153db87924ced1218f208e9c86dc5608168be0bf0e05821e248b8409fc79277"
+      "sha256": "bc99d8da414aa6b21eb58449efe5b3f18190657521ca4c7d19a71970375ed191"
     }
   },
   "session_0_accuracy": {

@@ -47,7 +47,7 @@
   "weights": {
     "2": {
       "file": "cub-resnet18-224-seed2.safetensors",
-      "sha256": "b3625f90457abbb754770cbcf3e787d775dfdbfc916891f2d1d1faaff6eab541"
+      "sha256": "68b006e0fe98366f867aec5aff670ee1b4f6804d084f54b7603d7aa77867032e"
     }
   },
   "session_0_accuracy": {

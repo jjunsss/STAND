@@ -47,15 +47,15 @@
   "weights": {
     "1": {
       "file": "cars-resnet12-84-seed1.safetensors",
-      "sha256": "729f6d6f526e6a5629a7d7220eeaadc68b31cd5ec1eedf8677ac283ba23e4e9e"
+      "sha256": "0873cf0779299809e52676876e6751a9ce49c3862188c31dfa3dbfe7719c2117"
     },
     "2": {
       "file": "cars-resnet12-84-seed2.safetensors",
-      "sha256": "2a19fe0f9da10cb7249543efe55ed55522b9910db697e527e99afd337d06b896"
+      "sha256": "d51ca3755dcb3d391cdc450d2ccfaa459638e1ed1d1592392d3066d8599c0201"
     },
     "3": {
       "file": "cars-resnet12-84-seed3.safetensors",
-      "sha256": "7056e9df4e5c325dc5a89abc2b57d958d6f6d2d03aa038ff07b6ab02c5421f0e"
+      "sha256": "f22c7d431553e89ed5a4224d829bac4ab75eb263b8753f88e26a0cdbdfec6ef0"
     }
   },
   "session_0_accuracy": {

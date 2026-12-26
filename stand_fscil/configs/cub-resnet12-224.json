@@ -47,15 +47,15 @@
   "weights": {
     "1": {
       "file": "cub-resnet12-224-seed1.safetensors",
-      "sha256": "dae05281f0f9a1a0753ac19d3980ea0a74c21bebbd603e06be39e414616437de"
+      "sha256": "26a2ba92f7dc330cfa9db7f7f3392e9508f8cddf89c35e0813cac30423f2eb05"
     },
     "2": {
       "file": "cub-resnet12-224-seed2.safetensors",
-      "sha256": "3ca039d70cbad61a14b4c7f79e333e96eb96c6a87c9d12008e5c7f5462f8c60a"
+      "sha256": "37980c5f3b8158784d34ba022b810c05c345f6e8f43dc146d471a7f92d187557"
     },
     "3": {
       "file": "cub-resnet12-224-seed3.safetensors",
-      "sha256": "0cb8a54b871975cb8255404d3c8a87de7c67b99da15c17438f7ba2a0fd361125"
+      "sha256": "249e9f47cde1edda86d22e74bad5a73b5e18c5a70a29ed96628fefc2d776d37f"
     }
   },
   "session_0_accuracy": {

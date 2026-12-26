@@ -47,7 +47,7 @@
   "weights": {
     "2": {
       "file": "cars-vitb16-224-seed2.safetensors",
-      "sha256": "81054b608127d23a9e99b6c0cbb2e0230aed26fbdeddb8b51b952f96830a0506"
+      "sha256": "c866ae91742fa8243d66f8ee9d458b4d57cb5af3b094d110729b929a38a0d623"
     }
   },
   "session_0_accuracy": {

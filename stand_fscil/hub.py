@@ -9,7 +9,7 @@ from .data import evaluation_transform, load_index, plain
 from .modeling import StandModel
 
 CONFIGS = Path(__file__).parent / "configs"
-RELEASE = "https://github.com/jjunsss/STAND/releases/download/v1.0/"
+RELEASE = "https://github.com/jjunsss/STAND/releases/download/v1.1/"
 
 
 def list_models():
@@ -70,7 +70,7 @@ def _configs():
 
 
 def _download(file, sha256):
-    path = Path(torch.hub.get_dir()) / "checkpoints" / file
+    path = Path(torch.hub.get_dir()) / "checkpoints" / f"{sha256[:12]}-{file}"
     if not path.is_file():
         path.parent.mkdir(parents=True, exist_ok=True)
         torch.hub.download_url_to_file(RELEASE + file, str(path), hash_prefix=sha256)

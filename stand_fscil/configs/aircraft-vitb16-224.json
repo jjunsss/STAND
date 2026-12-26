@@ -47,7 +47,7 @@
   "weights": {
     "2": {
       "file": "aircraft-vitb16-224-seed2.safetensors",
-      "sha256": "bfe833364b47eaf7dc25b0507b23cd28e26e4a5e55dcfc594d992adf141b1074"
+      "sha256": "5753d01190a53ef9d6aa1bdfb150cfe38b7b9790b633217753726beeb2529972"
     }
   },
   "session_0_accuracy": {

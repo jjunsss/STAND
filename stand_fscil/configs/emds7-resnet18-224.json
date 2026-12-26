@@ -47,7 +47,7 @@
   "weights": {
     "2": {
       "file": "emds7-resnet18-224-seed2.safetensors",
-      "sha256": "58bb64999fc1a7677208e491d51ec60c441e98e9458211ce731bc97dffc65d0b"
+      "sha256": "c55c493f961a9dc3c05017b67918edc3ac27003b3ca123f3ab982b3a7685fc48"
     }
   },
   "session_0_accuracy": {

@@ -47,7 +47,7 @@
   "weights": {
     "2": {
       "file": "cub-mobilenetv2-scratch-224-seed2.safetensors",
-      "sha256": "f288247bdcab5926c9b0439dede6cba25cf50ac6d6e65e4c6a7857e028cfe170"
+      "sha256": "225dc1125dc043d73437f77e33b34e888a3b8e960a4a18e1a9410643c74fb83b"
     }
   },
   "session_0_accuracy": {

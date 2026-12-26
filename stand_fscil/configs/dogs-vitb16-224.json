@@ -47,7 +47,7 @@
   "weights": {
     "2": {
       "file": "dogs-vitb16-224-seed2.safetensors",
-      "sha256": "5867dd597b936e87fa49cccf284e437f944e96f63111860d63f12826c040296f"
+      "sha256": "aead506b28d1edc086b49155553a7a06057dd2aa653132ca81e44c3801c5d2bf"
     }
   },
   "session_0_accuracy": {

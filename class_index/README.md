@@ -11,12 +11,11 @@ Each CSV lists class labels, names and first sessions. Use [`load_index`](../doc
 <tr><td nowrap><a href="cub.csv"><code>cub</code></a></td><td nowrap>CUB-200-2011</td><td nowrap>100 + 10 &times; (10-way 5-shot)</td><td nowrap align="right">3000</td><td nowrap align="right">5794</td></tr>
 <tr><td nowrap><a href="miniimagenet.csv"><code>miniimagenet</code></a></td><td nowrap>miniImageNet</td><td nowrap>60 + 8 &times; (5-way 5-shot)</td><td nowrap align="right">30000</td><td nowrap align="right">10000</td></tr>
 <tr><td nowrap><a href="emds7.csv"><code>emds7</code></a></td><td nowrap>EMDS-7</td><td nowrap>19 + 5 &times; (3-way 3-shot)</td><td nowrap align="right">380</td><td nowrap align="right">965</td></tr>
-<tr><td nowrap><a href="aircraft50.csv"><code>aircraft50</code></a></td><td nowrap>FGVC-Aircraft</td><td nowrap>50 + 10 &times; (5-way 5-shot)</td><td nowrap align="right">1667</td><td nowrap align="right">3333</td></tr>
-<tr><td nowrap><a href="aircraft50_stand.csv"><code>aircraft50_stand</code></a></td><td nowrap>FGVC-Aircraft</td><td nowrap>50 + 10 &times; (5-way 5-shot)</td><td nowrap align="right">2500</td><td nowrap align="right">5000</td></tr>
+<tr><td nowrap><a href="aircraft50.csv"><code>aircraft50</code></a></td><td nowrap>FGVC-Aircraft</td><td nowrap>50 + 10 &times; (5-way 5-shot)</td><td nowrap align="right">2500</td><td nowrap align="right">5000</td></tr>
 </table>
 <!-- benchmarks:end -->
 
-**Aircraft splits.** Match the checkpoint to its split. Some training images in `aircraft` are test images in `aircraft50` and vice versa. The `aircraft50_stand` split keeps the class order and test images of `aircraft` and starts with 50 classes.
+`aircraft` starts with 60 classes and `aircraft50` starts with the first 50. Both use the same class order and test images.
 
 ## Photos
 

@@ -47,7 +47,7 @@
   "weights": {
     "2": {
       "file": "aircraft-resnet50-224-seed2.safetensors",
-      "sha256": "c9339e5f38c8999875d90cd55556a50cda196386a0c2270644202338ffe837f6"
+      "sha256": "dcfcc64ec9edc85639087ef578e364ea1c1eca5b6f8807d99b8608f0e449bbd9"
     }
   },
   "session_0_accuracy": {

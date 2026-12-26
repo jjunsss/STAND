@@ -47,7 +47,7 @@
   "weights": {
     "2": {
       "file": "miniimagenet-resnet12-84-seed2.safetensors",
-      "sha256": "2bc531041e84978d3278558f7fa6a713149ac2d3b53a1cc342688b1917aa3291"
+      "sha256": "666c3a76299849f8c25a57ed1c38c6f4546ec2aacf6383e4328d5ef7049ffaa1"
     }
   },
   "session_0_accuracy": {

@@ -47,15 +47,15 @@
   "weights": {
     "1": {
       "file": "aircraft-resnet12-84-seed1.safetensors",
-      "sha256": "7ee618741f4c2603869a3c4e7529a5793d76f873c69ba4da94641f841a14fd9e"
+      "sha256": "70c06d6d5b67df250c3fe82f6e0f02a3064289cd28e0ab79d3933587c2f23f7e"
     },
     "2": {
       "file": "aircraft-resnet12-84-seed2.safetensors",
-      "sha256": "857ec2816ea5b33711d097efcd4a0c31c7339342b8414b7facf2b40499917e2b"
+      "sha256": "05c0eceb646d1ff2eeffeaaea8ffa28bbea8e11ca458a28b09feee34d1c2c0aa"
     },
     "3": {
       "file": "aircraft-resnet12-84-seed3.safetensors",
-      "sha256": "fae796e53e8b3142314dae35b90b8b244a60751182478c5aff61ab7002e67f1d"
+      "sha256": "0efb2eac0de24d32ad0bfb373fc25a24322ebd8ec7abea83a4df99a20c6928b2"
     }
   },
   "session_0_accuracy": {
