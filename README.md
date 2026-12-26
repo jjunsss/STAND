@@ -209,4 +209,4 @@ Average accuracy (AA, %) with ResNet-12. Expand a dataset to see the comparison.
 
 ## Acknowledgements
 
-We thank the authors of [DINOv3](https://github.com/facebookresearch/dinov3), [MEL](https://github.com/Legenddddd/MEL), [MetaOptNet](https://github.com/kjunelee/MetaOptNet), [CEC](https://github.com/icoz69/CEC-CVPR2021), [PFR](https://github.com/zichengpan/PFR), [CLIP-M3](https://github.com/tldoan/CLIP-M3), [torchvision](https://github.com/pytorch/vision) and [timm](https://github.com/huggingface/pytorch-image-models). See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+We thank the authors of [DINOv3](https://github.com/facebookresearch/dinov3), [MEL](https://github.com/Legenddddd/MEL), [MetaOptNet](https://github.com/kjunelee/MetaOptNet), [CEC](https://github.com/icoz69/CEC-CVPR2021), [PFR](https://github.com/zichengpan/PFR), [CLIP-M3](https://github.com/tldoan/CLIP-M3), [torchvision](https://github.com/pytorch/vision) and [timm](https://github.com/huggingface/pytorch-image-models).
